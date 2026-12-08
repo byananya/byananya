@@ -8,7 +8,7 @@ alt="Header banner"
 
 <!-- AI systems technology icons -->
 
-<p align="right">
+<!-- <p align="right">
   <img
     src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
     width="72"
@@ -46,20 +46,20 @@ alt="Header banner"
     alt="Docker"
   />
 </p>
-
-<br />
+ -->
+<!-- <br /> -->
 
 
 <!-- <p align="center">
   <img src="https://ghchart.rshah.org/39d353/byananya" width="100%" alt="Contribution calendar" />
 </p> -->
 
-<p align="center">
+<!-- <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com/?font=Cormorant+Garamond&size=22&duration=4000&pause=1000&color=B79B72&center=true&vCenter=true&width=1050&lines=AI+Systems+Researcher+%C2%B7+AI+Automation+Engineer+%C2%B7+Founder%2C+CEO+and+CTO+of+Pulse+AI;BTech+Computer+Science+Engineering+%C2%B7+MS+Computer+Science+Engineering+at+UCSC;Previously+at+Infosys%2C+Shell%2C+Inovalon+and+others"
+    src="https://readme-typing-svg.demolab.com/?font=Cormorant+Garamond&size=22&duration=4000&pause=1000&color=B79B72&center=true&vCenter=true&width=1050&lines=AI+Researcher+%C2%B7+AI+Automation+Engineer+%C2%B7+Founder%2C+CEO+and+CTO+of+Pulse+AI;BTech+Computer+Science+Engineering+%C2%B7+MS+Computer+Science+Engineering+at+UCSC;Previously+at+Infosys%2C+Shell%2C+Inovalon+and+others"
     alt="Introduction"
   />
-</p>
+</p> -->
 <!-- Introduction -->
 
 <br />

@@ -62,50 +62,49 @@ alt="Header banner"
 </p> -->
 <!-- Introduction -->
 
-<br />
-<br />
+<!-- <br />
+<br /> -->
 
 <!-- GitHub activity -->
 
-<p align="left">
+<!-- <p align="left">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=byananya&theme=github_dark" height="180" alt="Commit hours" />
   <img src="https://streak-stats.demolab.com?user=byananya&hide_border=true&background=0d1117&ring=C9A86A&fire=C9A86A&currStreakNum=F4EDE0&currStreakLabel=C9A86A&sideNums=F4EDE0&sideLabels=C9A86A&dates=8B949E&stroke=30363D" height="180" alt="Streak" />
-</p>
+</p> -->
 
-<br />
+<!-- <br /> -->
 
-<p align="center">
+<!-- <p align="center">
   <img
     src="https://raw.githubusercontent.com/byananya/byananya/output/ambient.svg?v=2"
     alt="GitHub contribution activity"
     width="100%"
   />
-</p>
+</p> -->
 
-<br />
+<!-- <br /> -->
 
 <!-- GitHub metrics -->
 
-<p align="center">
+<!-- <p align="center">
   <img
     src="https://raw.githubusercontent.com/byananya/byananya/main/github-metrics.svg"
     alt="GitHub metrics"
     width="100%"
   />
-</p>
+</p> -->
 
-<br />
+<!-- <br /> -->
 
 <!-- Pikachu -->
 
-<p align="right">
+<!-- <p align="right">
   <img
     src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/25.png"
     width="90"
     alt="Pikachu"
   />
-</p>
-
+</p> -->
 
 
 <!-- Footer banner -->

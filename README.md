@@ -1,5 +1,5 @@
 
-<!-- <p align="right">
+ <p align="right">
   <img
     src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
     width="72"
@@ -36,7 +36,7 @@
     height="72"
     alt="Docker"
   />
-</p> -->
+</p> 
 
 <!-- <br />
 
